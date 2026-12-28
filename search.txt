@@ -1,0 +1,35 @@
+1-  Clean folder architecture
+- افصل حسب المسؤولية، مش حسب نوع الملف بس: كل folder ليه غرض واضح.
+- اسم الـ folder يقول محتواه: components, utils, services, hooks, assets.
+- حاجة واحدة في الملف الواحد: ملف لكل component أو لكل مجموعة functions مرتبطة.
+- متحطش كل حاجة في root: الـ source كله في src/.
+- جمّع الحاجات المرتبطة مع بعض (feature-based) لما المشروع يكبر.
+- ثبّت طريقة التسمية للـ folders (kebab-case أو camelCase) والتزم بيها في المشروع كله.
+- أي حد يفتح المشروع لازم يعرف كل حاجة فين من غير ما يدوّر.
+----------------------------
+ 
+2-  Respect rules of naming variables
+- camelCase للـ variables والـ functions.
+- PascalCase للـ classes والـ components.
+- UPPER_SNAKE_CASE للثوابت الحقيقية.
+- الاسم يكون معبّر ويشرح نفسه، مش x أو data1.
+- الـ booleans تبدأ بـ is أو has أو can.
+- الـ functions تبدأ بفعل (calculate, fetch, get, create).
+- الـ arrays بصيغة الجمع، والعنصر الواحد بصيغة المفرد.
+- متسميش بحرف واحد إلا في loops صغيرة (i, j).
+- اتجنب الاختصارات الغامضة.
+- اكتب بالإنجليزي وبنفس الأسلوب في الكود كله، وانتبه للـ typos.
+------------------------------------
+ 
+3- Clean JS code
+- function تعمل حاجة واحدة بس وتكون صغيرة.
+- متكررش الكود (DRY): لو كتبته مرتين، اعمله function.
+- استخدم const أولاً، وlet لو هتغيّر القيمة، وvar لأ.
+- استخدم === بدل == عشان تتجنب الـ type coercion.
+- متستخدمش magic numbers: حطها في constant باسم معبّر.
+- استخدم early return بدل if متداخلة كتير.
+- استخدم array methods (map, filter, reduce) لما تكون أوضح من الـ loop.
+- تنسيق ثابت: indentation واحد، semicolons بشكل متسق، ويفضل Prettier وESLint.
+- الـ comments تشرح "ليه" مش "إيه".
+- امسح الكود الميت والـ console.log اللي كنت بتجرّب بيها.
+- تعامل مع الـ edge cases (array فاضية، قيمة undefined).
